@@ -49,8 +49,7 @@ export function getUserProfile(userId: string): UserProfile | null {
  // TODO: Implement the following logic for the AI agent:
  // 1\. Construct the API endpoint URL: \`/api/users/{userId}\`.
  // 2\. Use the \`fetch\` API to make a GET request to the endpoint.
- // 3\. Handle the case where the response is not ok (e.g., 404), log an error
-and return null.
+ // 3\.  Handle the case where the response is not ok (e.g., 404), log an errorand return null.
  // 4\. If the response is ok, parse the JSON body.
  // 5\. Transform the raw API data into the \`UserProfile\` format:
  // \- map \`firstName\` and \`lastName\` to a single \`fullName\` property.
