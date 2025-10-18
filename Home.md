@@ -1,1 +1,1 @@
-See contents
+See sidebar
