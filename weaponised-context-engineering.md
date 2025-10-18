@@ -36,6 +36,7 @@ The most effective pattern for this is the **"Pseudocode Prompt"**:
 
 **Example:**
 
+```typescript
 // File: src/features/new-module/index.ts
 
 /\*\*
@@ -56,6 +57,7 @@ and return null.
  // \- convert \`joinDate\` from a string to a Date object.
  // 6\. Return the transformed UserProfile object.
 }
+```
 
 By embedding the prompt directly within the code as a structured set of tasks,
 we create a high-fidelity context that is almost impossible for the agent to
