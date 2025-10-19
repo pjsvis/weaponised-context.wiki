@@ -24,5 +24,5 @@ engineering decisions.
 
 Analyses and technical discussions that inform our work.
 
-- [Substrate Analysis \- A Tale of Two Models](Substrate-Analysis-A-Tale-of-Two-Models)
-- [Why Bun is the Ultimate Toolkit for Local AI Development](Why-Bun-is-the-Ultimate-Toolkit)
+- [First Responder Protocol for AI](first-responder-protocol-for-ai)
+- [Why Bun is the Ultimate Toolkit for Local AI Development](Why-Bun-is-the-Ultimate-AI-Toolkit)
