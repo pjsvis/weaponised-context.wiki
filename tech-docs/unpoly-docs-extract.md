@@ -1,4 +1,4 @@
-# Unpoly Documentation Extract - UI Patterns
+## Unpoly Documentation Extract - UI Patterns
 
 This document contains a selection of code snippets and documentation for Unpoly
 UI patterns.
