@@ -8,7 +8,7 @@ living collection of our frameworks, concepts, and case studies.
 
 These articles introduce the foundational principles that guide our work.
 
-- [An Introduction to Persona Engineering](https://www.google.com/search?q=./An-Introduction-to-Persona-Engineering)
+- [An Introduction to Persona Engineering](Introduction-to-Persona-Engineering.md)
 - [The Four-Layer Cognitive Architecture](https://www.google.com/search?q=./The-Four-Layer-Cognitive-Architecture)
 - [The Brain and Library Model for AI](https://www.google.com/search?q=./The-Brain-and-Library-Model-for-AI)
 
